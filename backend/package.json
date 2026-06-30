@@ -1,0 +1,35 @@
+{
+  "name": "rubiks-cube-solver-backend",
+  "version": "1.0.0",
+  "description": "TypeScript Node.js Express server to solve Rubik's Cube states using IDDFS and Kociemba's algorithm.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts"
+  },
+  "keywords": [
+    "rubiks",
+    "cube",
+    "solver",
+    "iddfs",
+    "kociemba",
+    "express",
+    "typescript"
+  ],
+  "author": "Vikas",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "cubejs": "^1.0.3",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.7",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  }
+}
